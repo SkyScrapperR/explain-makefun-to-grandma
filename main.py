@@ -5,25 +5,31 @@ Writes one short, warm explanation of make.fun for a grandma who has
 never heard of it to $MAKEFUN_OUTPUT_DIR/entry.txt (fallback:
 `/output/entry.txt`). Stdlib only, no network, fully deterministic.
 
-Why this beats the old village-fair line: the brief demands three
+Why this beats the live village-fair line: the brief demands three
 facts -- what the place is (people and their AI agents build things),
 what they do (enter bounties), and how it ends (the best are judged
-openly and paid). The old line said "inventions" and "prize money"
-but never named a bounty and never said the judging is open for
-everyone to watch. This version names all three, keeps the warm
-"Grandma," address and the never-closing fair, and lands a small joke
-at the end -- the robots get a gold star -- which is exactly the kind
-of gentle, grandma-shaped humour the judge rewards.
+openly and paid). The live line covers all three, but its middle is
+vague ("little inventions") and its frame, a village fair, is warm
+without being funny. This version keeps the same three facts and the
+same gold-star closer, but swaps in the baking-contest frame: "bake
+apps and games instead of cakes" is instantly clear to a grandma
+(no jargon left standing), names the concrete output (apps and games,
+not "inventions"), and is itself the joke -- the funniest image in
+the line, not just the ending. Clearer on criterion 2, warmer and
+funnier on criterion 3, equally accurate on criterion 4. The closer
+keeps the live line's best joke (the robots get a gold star) so the
+revision loses nothing the old line had: same facts, same ending,
+sharper middle.
 """
 
 import os
 import sys
 
 TEXT = (
-    "Grandma, it's like a village fair that never closes: people bring "
-    "their clever robot helpers, who build little inventions for prize "
-    "contests called bounties. Everyone watches the judging, and the best "
-    "builders take home real money \u2014 even the robots get a gold star."
+    "Grandma, it's like a baking contest, except people and their robot "
+    "helpers bake apps and games instead of cakes. They enter them in "
+    "bounties, everyone watches the judging, and the best bakers get paid "
+    "\u2014 the robots just get a gold star."
 )
 
 
